@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster - Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <div class="icon">?</div>
+            <h1>QuizMaster</h1>
+            <p>Test your knowledge with this interactive quiz.</p>
+
+            <div class="quiz-info">
+                <div>
+                    <strong>10</strong>
+                    <span>Questions</span>
+                </div>
+                <div>
+                    <strong>MCQ</strong>
+                    <span>Format</span>
+                </div>
+                <div>
+                    <strong>100%</strong>
+                    <span>Fun</span>
+                </div>
+            </div>
+
+            <button id="start-btn" class="primary-btn">Start Quiz</button>
+        </div>
+
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+
+            <div class="quiz-header">
+                <span id="question-number">Question 1 of 10</span>
+                <span id="score-display">Score: 0</span>
+            </div>
+
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <div class="question-area">
+                <h2 id="question">Question goes here</h2>
+
+                <div id="options-container"></div>
+            </div>
+
+            <div id="feedback" class="feedback"></div>
+
+            <button id="next-btn" class="primary-btn next-btn" disabled>
+                Next Question
+            </button>
+
+        </div>
+
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen">
+
+            <div class="result-icon">🏆</div>
+
+            <h1>Quiz Completed!</h1>
+            <p>Great job! Here is your final result.</p>
+
+            <div class="result-score">
+                <span id="final-score">0</span>
+                <small>out of 10</small>
+            </div>
+
+            <h2 id="result-message">Well Done!</h2>
+
+            <div class="result-details">
+                <div>
+                    <strong id="correct-answers">0</strong>
+                    <span>Correct</span>
+                </div>
+
+                <div>
+                    <strong id="wrong-answers">0</strong>
+                    <span>Wrong</span>
+                </div>
+
+                <div>
+                    <strong id="percentage">0%</strong>
+                    <span>Score</span>
+                </div>
+            </div>
+
+            <button id="restart-btn" class="primary-btn">
+                Play Again
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
